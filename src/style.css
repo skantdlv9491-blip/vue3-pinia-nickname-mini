@@ -1,0 +1,81 @@
+/* ====== base ====== */
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    "Apple SD Gothic Neo",
+    "Noto Sans KR",
+    Arial,
+    sans-serif;
+  line-height: 1.4;
+}
+
+/* ====== layout ====== */
+.app {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6e8eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* ====== form ====== */
+.input {
+  flex: 1;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #d6d9de;
+  border-radius: 10px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #9aa4b2;
+}
+
+.btn {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d6d9de;
+  border-radius: 10px;
+  background: #f7f8fa;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 14px;
+}
